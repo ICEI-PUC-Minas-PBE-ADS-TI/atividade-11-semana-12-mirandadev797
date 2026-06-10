@@ -4,12 +4,12 @@ Nesta atividade, vamos trabalhar com uma API de mercado para montar uma interfac
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: MArina Miranda Nunes    
+- Matrícula: 927429
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - LISTA DE CARDS COM FILMES - AQUI >>
+LISTA DE CARDS COM FILMES ![Homepage](public/img/2026-06-10_16-58.png)
 
-<<  COLOQUE A IMAGEM - RESULTADO DE UMA PESQUISA - AQUI >>
+RESULTADO DE UMA PESQUISA ![Home_busca](public/img/2026-06-10_16-59.png)
 

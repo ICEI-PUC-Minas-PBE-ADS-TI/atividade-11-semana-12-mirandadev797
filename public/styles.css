@@ -1,0 +1,91 @@
+/* Reset básico e fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #1a1a2e; 
+    color: #eee;               
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #e0b030;
+}
+
+/* Área de busca centralizada */
+#search-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#search {
+    padding: 8px 12px;
+    width: 300px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+}
+
+#btnSearch {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #e0b030;
+    color: #1a1a2e;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btnSearch:hover {
+    background-color: #20c9a7;
+}
+
+/* Mensagem de feedback */
+#message {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #aaa;
+}
+
+/* Grid de cards */
+#movie-list {
+    display: flex;
+    flex-wrap: wrap;        /* quebra linha qndo necessário */
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Card individual */
+.card {
+    background-color: #16213e;
+    border-radius: 10px;
+    width: 200px;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+    color: #e0b030;
+}
+
+.card p {
+    font-size: 0.8rem;
+    color: #bbb;
+    margin-bottom: 4px;
+}

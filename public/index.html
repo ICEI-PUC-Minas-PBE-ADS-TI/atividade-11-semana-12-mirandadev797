@@ -1,13 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todos os Itens</title>
-    <script src="script.js"></script>
+    <title>Catálogo de Filmes</title>
+    <!-- linka ao arquivo CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    
+
+    <!-- título da página -->
+    <h1>🎬 Catálogo de Filmes</h1>
+
+    <!--texto + botão -->
+    <div id="search-area">
+        <input 
+            id="search" 
+            type="text" 
+            placeholder="Buscar filme...">
+        
+        <button id="btnSearch">Buscar</button>
+    </div>
+
+    <!-- Msg de feedback (carregando, erro, vazio) -->
+    <!-- JS vai preencher quando necessário -->
+    <p id="message"></p>
+
+    <!-- cards dos filmes, onde o JS vai inserir os filmes -->
+    <div id="movie-list"></div>
+
+    <!-- Script final do body p/ HTML já carregar antes do JS rodar -->
+    <script src="script.js"></script>
 </body>
 </html>
+
+<!--3aa12dd9929d37aa75dc04ee6ecc227d 
+Token: eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIzYWExMmRkOTkyOWQzN2FhNzVkYzA0ZWU2ZWNjMjI3ZCIsIm5iZiI6MTc4MTExODA1MC40ODE5OTk5LCJzdWIiOiI2YTI5YjQ2MjkwMWUxYjY4NWNhZTEyZDIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.wpiYoX-tng4B3ARgL0SW1eQgxyN93yJOIoM5ogmaurc  -->
